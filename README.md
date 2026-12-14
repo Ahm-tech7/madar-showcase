@@ -35,4 +35,14 @@ I designed and built the app and its Supabase backend, using AI tools for schema
 
 ## Screenshots
 
-_Screenshots coming soon._
+**Home page (English)**
+
+![Home page in English](screenshots/home-en.png)
+
+**Home page (Arabic)**
+
+![Home page in Arabic](screenshots/home-ar.png)
+
+**Fleet page**
+
+![Fleet page](screenshots/fleet-en.png)
